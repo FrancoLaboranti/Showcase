@@ -15,7 +15,8 @@ Five against five, with sliding tackles that floor a man, a special shot for eve
 - touch: <span class="k round">SWITCH</span> takes the mate nearest the ball, and <span class="k round">SPECIAL</span> glows when a press will fire it.
 - keys: [W] [A] [S] [D] move (or the arrows)
 - keys: [Shift] sprint (it spends stamina)
-- keys: [K] shoot (hold to charge), or jump without the ball
+- keys: [K] shoot (hold to charge)
+- keys: [O] jump, then [K] in the air for a header
 - keys: [J] pass to the mate you point at (hold for a lob)
 - keys: [L] sliding tackle, or a shoulder barge with the ball (your keeper picks it up)
 - keys: [I] special shot
