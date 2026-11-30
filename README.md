@@ -1,6 +1,7 @@
-# Showcase: A World of Games, Built for the Browser
+# Showcase: A World of Games for the Browser, on Any Device
 
-30 games, simulations and visual toys, free to play in the browser on a phone or a computer.
+30 games, simulations and visual toys, free to play in the browser on whatever device is at hand: a phone or a tablet by
+touch, a computer by keyboard and mouse, and any of them with a gamepad.
 
 Sneak through a dead town and fix the truck that gets you out, build a kingdom and tear down your rival's, run a street
 food stand through a week of hungry queues, or plant a garden that keeps growing after you leave. Beside them sit the
@@ -8,9 +9,20 @@ classics, rebuilt from scratch: Pac-Man, Donkey Kong, Kung-Fu Master, chess, pok
 
 ### ▶ Explore the Arcade: **https://francolaboranti.github.io/Showcase/**
 
-Play directly in your browser, with nothing to install or download. The Arcade works on desktop and mobile: on a
-phone, "Add to Home Screen" and it launches fullscreen like an app. Landscape games rotate themselves, so you just
-turn the phone sideways.
+Play directly in your browser, with nothing to install or download.
+
+## One collection, every device
+
+- **On a phone or a tablet**: every game has touch controls of its own (sticks, buttons, swipes or taps, whatever it
+  needs). "Add to Home Screen" and the Arcade launches fullscreen like an app; landscape games rotate themselves, so
+  you just turn the phone sideways.
+- **On a computer**: the keyboard and the mouse, in a window or fullscreen, and Chrome or Edge can install the Arcade
+  as an app there too.
+- **With a gamepad**: all 30 games, the menu and every button around them can be played with a gamepad (holding Start
+  lights the game's buttons, a long press of Back returns to the menu).
+- **The controls of the device in your hand**: each game's ⓘ button shows them, and on a computer its 🎮 button opens
+  them, where its keys and its gamepad buttons can be changed, each on its own tab, in that game's own look.
+- **Your progress stays on that device**: records and saved games are kept in the browser you play in.
 
 ## The games
 
@@ -66,12 +78,8 @@ and JavaScript inside it, drawing to a single `<canvas>`, with no framework and 
   sound libraries, cut, levelled and mixed for each game (their sources are in [LICENSE](LICENSE)); the few voices that
   have no recording yet are still synthesised in the browser.
 - **Designed for the browser**: games launch straight from the web, with no installation.
-- **Desktop and mobile**: every game has touch controls of its own (sticks, buttons, swipes or taps, whatever it
-  needs) and keyboard and mouse on a computer, and its ⓘ button shows the controls of the device in your hand.
-- **Playable with a gamepad**: the menu, every game and every button around it can be reached with a gamepad
-  (holding Start lights the game's buttons, a long press of Back returns to the menu). On a computer, a game's 🎮 button
-  opens its controls, where its keys and its gamepad buttons can be changed, each on its own tab, in that game's own
-  look.
+- **One page for every device**: each game reads the keyboard, the mouse and the gamepad through one shared input
+  module, which keeps its bindings and the player's changes to them, while its touch controls are its own.
 - **Independent projects**: each game lives in its own folder under `Games/` and keeps its own implementation, so it
   can evolve on its own. The only shared pieces are the Arcade's shell (the corner buttons and the info panel), its
   audio module and the sounds several games use.

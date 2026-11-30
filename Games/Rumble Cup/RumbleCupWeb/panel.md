@@ -36,7 +36,7 @@ Five against five, with sliding tackles that floor a man, a special shot for eve
 ## On the pitch
 - **A sliding tackle that lands on the man on the ball wins it.** Near or far, it takes the legs of whoever is in its way. You have no punch, but the CPU's players may punch whoever just hit one of theirs.
 - **A ball in the air is played first time.** At your waist, pass sends it to a mate, shoot volleys it and special fires your shot. Jump into a high ball to take it on the chest, and shoot in the air for a header (pass for a headed pass).
-- Your throw-ins, corners and keeper's kicks: the stick aims, pass plays it short and shoot sends it long.
+- Your throw-ins and keeper's kicks: the stick aims, pass plays it short and shoot sends it long. At a corner your mates crowd the box, and pass or shoot floats a cross to the one you point at.
 - **Your keeper is one more player.** Pass back to him along the ground and he is yours, with the ball at his feet. Lob it or clear it to him and he catches it like any ball he can pick up in his box, and that stops play for his kick.
 - Heavy players shrug off what sends a light one flying, and a body sent flying takes down the light ones it lands on. Floored, you cannot be hit again: mash any button to get up sooner.
 

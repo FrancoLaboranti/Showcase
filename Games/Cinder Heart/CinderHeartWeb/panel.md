@@ -12,17 +12,21 @@ Wren robbed the wrong reliquary and woke up with the last ember of a dead sun bu
 - keys: Click a unit to aim at it. Click an ability to read it, then again (or **Use**) to act.
 - keys: [1–9] pick an ability, again to act (1 is the basic attack, the last Guard)
 - keys: [←] [→] / [Tab] move the aim
-- keys: [Enter] / [Space] act, or the next line of a dialogue
+- keys: [Enter] / [Space] act (with nothing picked: take up the last ability again), or the next line of a dialogue
 - keys: [1] [2] answer in a dialogue
 - keys: [Q] [E] the previous or next ability
 - keys: The arrows and [Enter] also work the map, the Camp and every menu.
-- keys: [Esc] cancel or leave the Camp, [P] pause
-- pad: [LB] [RB] pick an ability, [A] to act
-- pad: Left and right on the D-pad move the aim, [B] puts the ability down
+- keys: [Esc] cancel, close the ring or leave the Camp, [P] pause
+- keys: [S] battle speed, [L] the battle log, [I] the next status of the unit under the ring
+- pad: [LB] [RB] or the right stick pick an ability, [A] to act
+- pad: [A] with nothing picked takes up the last ability again
+- pad: Left and right on the D-pad move the aim, [B] puts the ability down, a second [B] closes the ring
+- pad: [X] battle speed, [Y] the battle log
+- pad: [R3] reads the statuses of the unit under the ring, one per press, and [B] goes back to the ring
 - pad: The D-pad and [A] work the map, the Camp, a dialogue's answers and every menu
 - pad: [A] the next line of a dialogue, [B] cancels a box or leaves the Camp
 - pad: [Start] pause
-- The pause holds the battle speed (1x or 2x) and the battle log.
+- The two buttons at the top left of a fight set its speed (1x or 2x) and open the battle log.
 - Tap or click anything to read it: a unit or its plate, a status, a turn-order portrait. On your turn a unit takes two taps: the first one aims.
 
 ## In battle

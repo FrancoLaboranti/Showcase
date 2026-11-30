@@ -15,6 +15,7 @@ Tenés un puesto de comida al paso en la Costanera y una semana para hacerlo ren
 - **REPONER** (abajo a la derecha) compra un paquete durante el día, al doble de precio.
 - keys: [1] [2] [3] [4] paty, chori, sánguche, fritas
 - keys: [5] una bebida de la heladera
+- keys: [6] lleva el cursor a REPONER
 - keys: Las flechas mueven un cursor, y [Enter] o [Espacio] tocan lo que marca.
 - keys: [Retroceso] suelta el plato o la bebida que tenés en la mano
 - keys: [P] / [Esc] pausa, [M] sonido
@@ -22,6 +23,7 @@ Tenés un puesto de comida al paso en la Costanera y una semana para hacerlo ren
 - pad: La cruceta o el stick izquierdo mueven un cursor por el puesto, y [A] toca lo que marca.
 - pad: [X] [Y] [LB] [RB] paty, chori, sánguche, fritas
 - pad: [RT] una bebida de la heladera
+- pad: [LT] lleva el cursor a REPONER
 - pad: [B] suelta el plato o la bebida que tenés en la mano
 - pad: [Start] pausa, [Select] vuelve al menú
 

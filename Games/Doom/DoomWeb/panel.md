@@ -9,7 +9,7 @@ Fight your way down a foundry buried under the city: find the coloured keys, rea
 - touch: {btnUse} open doors, pull levers
 - touch: {btnReload} reload
 - touch: {btnMap} map
-- keys: Click the screen to capture the mouse: it looks, and the left button fires.
+- keys: Click the screen to capture the mouse: it looks, and a left click fires.
 - keys: [W] [A] [S] [D] move and strafe (the arrows move and turn)
 - keys: [Shift] run
 - keys: [F] fire

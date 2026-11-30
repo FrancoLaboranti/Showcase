@@ -17,7 +17,7 @@ Hold out against fifty waves of enemy tanks, from laser-sighted snipers and ramm
 - touch: {btnShop} shop (the game waits)
 - touch: Tap the **rage bar**, under your health, when it is full.
 - keys: [W] [A] [S] [D] drive (or the arrows)
-- keys: Mouse aims, the left button fires and the right one sends a homing missile.
+- keys: The mouse aims: hold a left click to fire, and a right click sends a homing missile.
 - keys: [Shift] boost (hold)
 - keys: [Q] rage, when the bar is full
 - keys: [Tab] shop (the game waits)

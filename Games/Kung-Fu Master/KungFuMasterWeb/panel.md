@@ -7,6 +7,7 @@ Fight your way up a tower, hall by hall, as grapplers, knife throwers, brutes an
 - Beat enough of a floor's fighters (the red **ENEMY** bar counts them down) and its guardian comes out. If the **TIME** runs out, you lose a life.
 - Every fighter you beat gives a little energy back, and passing the middle of a floor saves your place.
 - Three lives, and one more at 30,000, 80,000 and 150,000 points. A continue restarts the floor with the score back at zero.
+- Close the game whenever you like: your run waits at the start or the middle of the floor you reached, and the title offers **RESUME RUN** beside a new game. Only a GAME OVER ends it.
 - After the Grandmaster the tower starts again, faster.
 
 ## Controls
@@ -19,9 +20,9 @@ Fight your way up a tower, hall by hall, as grapplers, knife throwers, brutes an
 - keys: [J] [K] [L] high punch, low punch, kick (or [Z] [X] [C])
 - keys: [V] / [B] block, while you hold it
 - keys: [P] / [Esc] pause
-- pad: The D-pad or the left stick walks, jumps (up) and crouches (down), and [RB] held makes you run
-- pad: [A] jump (hold a direction to jump forward), and start or continue
-- pad: [X] [B] [Y] high punch, low punch, kick
+- pad: The D-pad or the left stick walks, jumps (up) and crouches (down), and [LT] held makes you run
+- pad: [A] jump (hold a direction to jump forward), and start, resume or continue
+- pad: [X] [Y] [B] high punch, low punch, kick
 - pad: [RT] block, while you hold it
 - pad: [Start] pause, and [B] fights on
 

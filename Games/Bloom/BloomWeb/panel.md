@@ -7,6 +7,7 @@ Plant tulips, daffodils and hydrangeas, water them, and gather the petals their 
 - Buy the next plot with **Expand** (in Land, or tap your petals at the top).
 - New plants and objects unlock as you grow, place and paint. The **journal**, the book at the top, says what each one asks for.
 - With enough petals, **Sprinklers** in the Water tray water the whole garden for you, even while you are away.
+- Keep up to six gardens. The menu shows each one with a picture of how you left it, **New garden** starts another, and the x on a card deletes that one.
 
 ## Controls
 - **Tap** a bloom to gather its petals, or **drag** across soil, plants or blooms to plant, water or gather several at once.
@@ -16,12 +17,19 @@ Plant tulips, daffodils and hydrangeas, water them, and gather the petals their 
 - keys: [1–6] the six tools, in the order below
 - keys: [+] / [-] zoom (the wheel too)
 - keys: [P] / [Esc] pause, [M] sound
-- keys: On the menu [↑] / [↓] pick Continue or New garden and [Enter] chooses
+- keys: On the menu the arrows pick a garden or New garden, [Enter] opens it and [Delete] deletes the lit garden (it asks first)
+- pad: The **left stick** walks a cursor over the garden and **A** does what the tool does there. Keep A down and move to plant, water or gather a whole row.
+- pad: **X** opens the card of the plant or object under the cursor (in Paint it flips between colours and designs, in Land it opens Expand), and **B** closes whatever is open.
+- pad: **LB** and **RB** change the tool, and the **D-pad** picks the seed, the colour or the object in the tray.
+- pad: **Y** lights up the panels, cards and buttons. Walk the light with the D-pad and press with A. On a design, X deletes it.
+- pad: On the menu the D-pad picks a garden, A opens it and X deletes it (it asks first).
+- pad: The **right stick** looks around, **RT** and **LT** zoom, and **Start** pauses.
+- pad: In the studio the stick moves the brush and A paints. Y swaps to the eraser, X picks up a colour, LB and RB undo and redo, and B takes you to its buttons.
 
 ## The six tools
 - **Plant**: pick a seed, then tap soil or an empty pot.
 - **Water**: tap or drag across thirsty plants.
-- **Paint**: pick a colour or a design and tap objects, at no cost. **New** opens the studio, to draw a design of your own.
+- **Paint**: pick a colour or a design and tap objects, at no cost. **New** opens the studio, to draw a design of your own, and **Delete** drops the picked one (whatever wears it keeps it).
 - **Decorate**: pick an object and tap free ground. Tap a placed one to turn it or put it away.
 - **Land**: lay grass, soil, paths or water.
 - **Move**: tap a plant or an object, then the spot where it goes.

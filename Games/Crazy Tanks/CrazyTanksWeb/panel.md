@@ -17,7 +17,7 @@ Race fifteen rival tanks on a circuit generated fresh for every race, across six
 - keys: [W] [A] [S] [D] the same as the arrows, in the menus too
 - keys: [Space] fire a bomb (one every two seconds)
 - keys: [Shift] nitro (hold)
-- keys: [Enter] / [Esc] confirm, go back (or click a row's left or right half)
+- keys: [Enter] / [Backspace] confirm, go back (or click a row's left or right half)
 - keys: [P] pause
 - pad: [RT] throttle: the further you squeeze it, the faster you go
 - pad: [LT] brake and reverse
@@ -33,7 +33,7 @@ Race fifteen rival tanks on a circuit generated fresh for every race, across six
 - Tuck in right behind another tank for a second, then pull out of its wake: the tow shoots you past.
 - A slick patch on the road takes your steering for a moment, and on snow the snowmen throw snowballs at you.
 - Some tracks have portals: drive off one edge and you come back in at the other.
-- **Back ({btnBack} or [Esc]) leaves a race at once**, with no confirmation, and in a tournament every point so far is lost.
+- **Back ({btnBack} or [Backspace]) leaves a race at once**, with no confirmation, and in a tournament every point so far is lost.
 
 ## Tips
 - Every biome grips differently: the desert holds your line, snow slides wide, and the rainy night is the fastest of all.

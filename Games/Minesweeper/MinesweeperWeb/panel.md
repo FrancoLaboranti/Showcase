@@ -5,7 +5,7 @@ A number on an open cell says how many of the eight cells around it hide a mine.
 
 ## Controls
 - touch: Tap a cell to dig it, press and hold to plant or lift a flag.
-- keys: Click a cell to dig it, right click (or hold the left button) to plant or lift a flag.
+- keys: Click a cell to dig it, right click (or hold a left click) to plant or lift a flag.
 - keys: Or steer a cursor with the arrows, [Enter] digs under it and [F] plants or lifts a flag.
 - pad: The D-pad or the stick steers a cursor over the field, [A] digs under it and [X] plants or lifts a flag.
 - {btnMode} Classic or Gold Rush
