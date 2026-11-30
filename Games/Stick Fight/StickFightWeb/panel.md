@@ -35,4 +35,3 @@ You are an ink stickman on a paper world, brawling across floating platforms. Ev
 - Going down is not the end: you get up at the start, and whoever you already dropped stays down.
 - **Your run is kept** when you leave. CONTINUE on the menu brings back the level you were on, from its start and with every fighter up again, or the next one if you had just cleared it. FIGHT starts a new run over it.
 - **Block crouched against a low strike**, and standing against one from the air.
-- Clearing a level gives back almost half your health, not all of it.
