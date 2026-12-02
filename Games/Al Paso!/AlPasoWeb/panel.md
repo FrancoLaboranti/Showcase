@@ -15,7 +15,7 @@ Tenés un puesto de comida al paso en la Costanera y una semana para hacerlo ren
 - **REPONER** (abajo a la derecha) compra un paquete durante el día, al doble de precio.
 - keys: [1] [2] [3] [4] paty, chori, sánguche, fritas
 - keys: [5] una bebida de la heladera
-- keys: [6] lleva el cursor a REPONER
+- keys: [6] entra a REPONER: las flechas eligen, [Enter] compra y [Retroceso] vuelve al puesto
 - keys: Las flechas mueven un cursor, y [Enter] o [Espacio] tocan lo que marca.
 - keys: [Retroceso] suelta el plato o la bebida que tenés en la mano
 - keys: [P] / [Esc] pausa, [M] sonido
@@ -23,7 +23,7 @@ Tenés un puesto de comida al paso en la Costanera y una semana para hacerlo ren
 - pad: La cruceta o el stick izquierdo mueven un cursor por el puesto, y [A] toca lo que marca.
 - pad: [X] [Y] [LB] [RB] paty, chori, sánguche, fritas
 - pad: [RT] una bebida de la heladera
-- pad: [LT] lleva el cursor a REPONER
+- pad: [LT] entra a REPONER: la cruceta o el stick eligen, [A] compra y [B] vuelve al puesto
 - pad: [B] suelta el plato o la bebida que tenés en la mano
 - pad: [Start] pausa, [Select] vuelve al menú
 
@@ -33,7 +33,7 @@ Tenés un puesto de comida al paso en la Costanera y una semana para hacerlo ren
 - **La barrita bajo cada pedido es la paciencia.** Cada plato se cobra al entregarlo, y cuanto antes atendés, más propina deja el cliente con el último.
 - Un plato que no pidió le saca paciencia y satisfacción. Uno que se enfrió en el mostrador también lo nota, y si nadie lo toma, se tira.
 - De lo que sobra a la noche una parte se echa a perder (las bebidas aguantan).
-- Desde las 20:24 no viene nadie nuevo, y a las 21:00 se cierra: tenés 35 segundos para despachar a los que quedan.
+- Desde las 20:24 no viene nadie nuevo, y cuando se va el último cliente el día termina. Si a las 21:00 todavía queda gente, tenés 35 segundos para despacharla.
 
 ## La clientela
 - **Gorra y celular**: apurado. Pide una sola cosa, a veces con bebida, y espera poco.
