@@ -11,7 +11,7 @@ The classic desk toy: lift a sphere, let it fall, and the impulse runs through t
 - {btnHold} freeze: everything stops in place, and a sphere you lift stays up there. Press it again and they all fall.
 - {btnReset} restart: they hang back at rest
 - keys: [↑] / [↓] add and take away a sphere too, [G] is ghost mode and [F] is freeze.
-- pad: **The D-pad's left and right** pick a sphere and a ring marks it. Hold [RT] to take it, lean **the left stick** to lift it as far as you like, and let go of [RT] to drop it.
+- pad: **The D-pad's left and right**, [LB] and [RB] or **the right stick** pick a sphere and a ring marks it, and [B] puts the ring out. Hold [RT] to take it, point **the left stick** where you want it to fly and push as far as you like, then let go of [RT] to drop it.
 - pad: Up and down on the D-pad add and take away a sphere, [X] is ghost mode and [Y] is freeze.
 
 ## Tips

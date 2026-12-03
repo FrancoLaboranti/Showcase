@@ -35,7 +35,7 @@ Every trip out of the shelter is a gamble: search the town for food, water, medi
 
 ## Staying alive
 - **Noise draws them.** The hatchet is as loud as a footstep, the pistol carries far, the shotgun farther, and a scream farthest of all. Sneaking is quiet.
-- Aim for the head: it takes three times the damage.
+- Aim for the head: a bullet there does three times the damage, the hatchet twice.
 - Hunger and thirst only drain outside. In the shelter time stands still, and a badly hurt survivor is patched up to 30 health.
 - The backpack has 8 slots, so choose what comes home.
 - **Death ends the run** and takes everything with it: the backpack, the stash and the truck's parts.

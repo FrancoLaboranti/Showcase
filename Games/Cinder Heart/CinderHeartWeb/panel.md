@@ -21,10 +21,10 @@ Wren robbed the wrong reliquary and woke up with the last ember of a dead sun bu
 - pad: [LB] [RB] or the right stick pick an ability, [A] to act
 - pad: [A] with nothing picked takes up the last ability again
 - pad: Left and right on the D-pad move the aim, [B] puts the ability down, a second [B] closes the ring
-- pad: [X] battle speed, [Y] the battle log
+- pad: [X] battle speed, [Y] the battle log, and with no ring open the right stick scrolls it up and down
 - pad: [R3] reads the statuses of the unit under the ring, one per press, and [B] goes back to the ring
 - pad: The D-pad and [A] work the map, the Camp, a dialogue's answers and every menu
-- pad: [A] the next line of a dialogue, [B] cancels a box or leaves the Camp
+- pad: [A] the next line of a dialogue, [B] cancels a box, leaves the Camp or puts out the light on a dialogue's Skip
 - pad: [Start] pause
 - The two buttons at the top left of a fight set its speed (1x or 2x) and open the battle log.
 - Tap or click anything to read it: a unit or its plate, a status, a turn-order portrait. On your turn a unit takes two taps: the first one aims.
