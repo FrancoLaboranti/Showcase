@@ -1,7 +1,7 @@
 # Afterfall
 > The town is dead. Noise is what gets you killed.
 
-Every trip out of the shelter is a gamble: search the town for food, water, medicine and parts, and make it back before they close in. Fix the truck at the far end of town and you can leave for good. You can fight back, and now and then the dead leave something behind, but every shot is heard.
+Every trip out of the shelter is a gamble: search the town for food, water, medicine and parts, and make it back before they close in. Fix the truck at the far end of town and you can leave for good. You can fight back, but every shot is heard.
 
 ## The way out
 - The truck needs a **car battery**, a **fuel can**, a **starter motor** and **10 scrap**, fitted in any order. The game saves as you go.
