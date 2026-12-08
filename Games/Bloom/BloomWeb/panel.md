@@ -7,7 +7,7 @@ Plant tulips, daffodils and hydrangeas, water them, and gather the petals their 
 - Buy the next plot with **Expand** (in Land, or tap your petals at the top).
 - New plants and objects unlock as you grow, place and paint. The **journal**, the book at the top, says what each one asks for.
 - With enough petals, **Sprinklers** in the Water tray water the whole garden for you, even while you are away.
-- Keep up to six gardens. The menu shows each one with a picture of how you left it, **New garden** starts another, and the x on a card deletes that one.
+- Keep up to six gardens, each with a name of your own. The menu shows each one with a picture of how you left it, **New garden** starts another and asks what to call it, the line under the **journal**'s title renames it, and the x on a card deletes that one.
 
 ## Controls
 - **Tap** a bloom to gather its petals, or **drag** across soil, plants or blooms to plant, water or gather several at once.
