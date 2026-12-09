@@ -6,6 +6,7 @@ Plant tulips, daffodils and hydrangeas, water them, and gather the petals their 
 ## Your garden
 - Buy the next plot with **Expand** (in Land, or tap your petals at the top).
 - New plants and objects unlock as you grow, place and paint. The **journal**, the book at the top, says what each one asks for.
+- Changed your mind? The two arrows beside your petals **undo** and **redo** what you built, from a seed or a path to an object placed, painted or moved. Your plants keep growing and your petals stay yours.
 - With enough petals, **Sprinklers** in the Water tray water the whole garden for you, even while you are away.
 - Keep up to six gardens, each with a name of your own. The menu shows each one with a picture of how you left it, **New garden** starts another and asks what to call it, the line under the **journal**'s title renames it, and the x on a card deletes that one.
 
@@ -16,6 +17,7 @@ Plant tulips, daffodils and hydrangeas, water them, and gather the petals their 
 - keys: A click is a tap. Drag anywhere else to look around.
 - keys: [1–6] the six tools, in the order below
 - keys: [+] / [-] zoom (the wheel too)
+- keys: [Ctrl+Z] undo, [Ctrl+Y] redo
 - keys: [P] / [Esc] pause, [M] sound
 - keys: On the menu the arrows pick a garden or New garden, [Enter] opens it and [Delete] deletes the lit garden (it asks first)
 - pad: The **left stick** walks a cursor over the garden and **A** does what the tool does there. Keep A down and move to plant, water or gather a whole row.
