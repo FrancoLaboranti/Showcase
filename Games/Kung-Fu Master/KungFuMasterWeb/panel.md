@@ -19,7 +19,7 @@ Fight your way up a tower, hall by hall, as grapplers, knife throwers, brutes an
 - keys: [S] crouch
 - keys: [J] [K] [L] high punch, low punch, kick (or [Z] [X] [C])
 - keys: [V] / [B] block, while you hold it
-- keys: [P] / [Esc] pause
+- keys: [P] / [Backspace] pause
 - pad: The D-pad or the left stick walks, jumps (up) and crouches (down), and [LT] held makes you run
 - pad: [A] jump (hold a direction to jump forward), and start, resume or continue
 - pad: [X] [Y] [B] high punch, low punch, kick
@@ -30,6 +30,7 @@ Fight your way up a tower, hall by hall, as grapplers, knife throwers, brutes an
 - <span class="k round hi">HIGH</span> is fast and short, at head height: small fighters duck under it.
 - <span class="k round lo">LOW</span> crouches as it hits, so it also ducks a high knife.
 - <span class="k round ki">KICK</span> reaches further but is slower. Crouched it is a sweep along the floor, in the air a flying kick.
+- Tap back, then forward, then <span class="k round ki">KICK</span> for the spinning kick: a full turn before the foot lands, and whoever it does not drop is shoved back a step.
 - Out of a run, down with LOW or KICK slides in along the floor.
 - **Block** stops what comes from the front (crouch to stop the low ones too). It still costs a little energy, and a few guardian attacks go through it.
 

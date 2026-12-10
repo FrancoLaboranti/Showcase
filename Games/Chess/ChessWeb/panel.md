@@ -6,7 +6,7 @@ Play a friend on the same screen, or an engine that ranges from a beginner of ab
 ## Controls
 - touch: **Drag** a piece, or **tap** it and then its square.
 - keys: **Drag** a piece, or **click** it and then its square.
-- keys: Or call up a square cursor with [↑] [↓] or [Enter]: the arrows walk it, [Enter] picks a piece and then its square, and [Esc] lets go.
+- keys: Or call up a square cursor with [↑] [↓] or [Enter]: the arrows walk it, [Enter] picks a piece and then its square, and [Backspace] lets go.
 - pad: The D-pad or the stick walks a square cursor, [A] picks a piece and then its square, and [B] lets go.
 - {btnPrev} {btnNext} one move back or forward
 - {btnFirst} {btnLast} the starting position, and back to the present

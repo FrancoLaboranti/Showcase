@@ -18,7 +18,7 @@ Plant tulips, daffodils and hydrangeas, water them, and gather the petals their 
 - keys: [1–6] the six tools, in the order below
 - keys: [+] / [-] zoom (the wheel too)
 - keys: [Ctrl+Z] undo, [Ctrl+Y] redo
-- keys: [P] / [Esc] pause, [M] sound
+- keys: [P] / [Backspace] pause, [M] sound
 - keys: On the menu the arrows pick a garden or New garden, [Enter] opens it and [Delete] deletes the lit garden (it asks first)
 - pad: The **left stick** walks a cursor over the garden and **A** does what the tool does there. Keep A down and move to plant, water or gather a whole row.
 - pad: **X** opens the card of the plant or object under the cursor (in Paint it flips between colours and designs, in Land it opens Expand), and **B** closes whatever is open.

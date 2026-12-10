@@ -18,7 +18,7 @@ Tenés un puesto de comida al paso en la Costanera y una semana para hacerlo ren
 - keys: [6] entra a REPONER: las flechas eligen, [Enter] compra y [Retroceso] vuelve al puesto
 - keys: Las flechas mueven un cursor, y [Enter] o [Espacio] tocan lo que marca.
 - keys: [Retroceso] suelta el plato o la bebida que tenés en la mano
-- keys: [P] / [Esc] pausa, [M] sonido
+- keys: [P] pausa, [M] sonido
 - keys: [R] dos veces: semana nueva, desde el lunes
 - pad: La cruceta o el stick izquierdo mueven un cursor por el puesto, y [A] toca lo que marca.
 - pad: [X] [Y] [LB] [RB] paty, chori, sánguche, fritas

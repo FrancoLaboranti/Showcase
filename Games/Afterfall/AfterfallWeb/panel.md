@@ -22,7 +22,7 @@ Every trip out of the shelter is a gamble: search the town for food, water, medi
 - keys: [1] [2] [3] hatchet, pistol, shotgun (or the wheel)
 - keys: [I] / [Tab] backpack
 - keys: [H] [F] [G] medicine, food, water
-- keys: [P] / [Esc] pause
+- keys: [P] / [Backspace] pause
 - pad: Left stick walks (a light push sneaks), right stick looks around.
 - pad: [RT] attack
 - pad: [A] use or pick up

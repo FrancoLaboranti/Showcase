@@ -16,7 +16,7 @@ Wren robbed the wrong reliquary and woke up with the last ember of a dead sun bu
 - keys: [1] [2] answer in a dialogue
 - keys: [Q] [E] the previous or next ability
 - keys: The arrows and [Enter] also work the map, the Camp and every menu.
-- keys: [Esc] cancel, close the ring or leave the Camp, [P] pause
+- keys: [Backspace] cancel, close the ring or leave the Camp, [P] pause
 - keys: [S] battle speed, [L] the battle log, [I] the next status of the unit under the ring
 - pad: [LB] [RB] or the right stick pick an ability, [A] to act
 - pad: [A] with nothing picked takes up the last ability again

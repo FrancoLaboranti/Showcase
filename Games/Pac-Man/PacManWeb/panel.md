@@ -14,10 +14,9 @@ Clear every pellet from the maze before the ghosts corner you: red chases you, p
 - keys: [W] [A] [S] [D] steer, or the arrows
 - pad: [D-pad] steer, or the left stick
 - Press a turn early: it is taken at the next opening.
-- keys: [P] pause, [Esc] back to the menu
+- keys: [P] pause, [Backspace] back to the menu
 - pad: [Start] pause, [Select] back to the menu
 - pad: [A] save a new record, play again
-- pad: [B] leave a new record unsaved
 
 ## Know this
 - **Three lives**, and one more at 10,000 points.
@@ -27,6 +26,7 @@ Clear every pellet from the maze before the ghosts corner you: red chases you, p
 - Clear a maze fast for a speed bonus, and without dying for a perfect bonus that grows with every perfect level in a row.
 - **Every fifth level is a bonus round**: no ghosts, eight fruits, 22 seconds. The maze itself changes every four levels.
 - Going back to the menu mid-game keeps the score out of the records.
+- **A new record is always kept.** Leave before OK and it is saved with the letters you have.
 
 ## Tips
 - The side tunnel slows the ghosts down, not you.

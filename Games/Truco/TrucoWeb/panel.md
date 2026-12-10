@@ -17,7 +17,7 @@ Mano a mano contra la CPU: tres cartas cada uno, la mano es de quien gana dos de
 - keys: [←] [→] cambiás de carta, y [Enter] la juega o saltea la espera
 - keys: Con [Shift] apretado, [←] [→] corren la carta de lugar
 - keys: [X] pone boca abajo la carta elegida para quemarla, y otra vez la da vuelta
-- keys: [↑] [↓], o [→] desde tu última carta, te llevan a los cantos, [Enter] canta el marcado y [Esc] te devuelve a tus cartas
+- keys: [↑] [↓], o [→] desde tu última carta, te llevan a los cantos, [Enter] canta el marcado y [Retroceso] te devuelve a tus cartas
 - keys: [T] truco, retruco o vale cuatro
 - keys: [E] [R] [F] envido, real envido, falta envido
 - keys: [Q] [N] quiero, no quiero

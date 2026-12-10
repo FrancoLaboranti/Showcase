@@ -22,7 +22,7 @@ Gather food, wood, gold and stone, spread your village across the map and raise 
 - keys: [Space] centre on the selection
 - keys: [Shift] + [1–9] save a group, [1–9] calls it back, twice centres it
 - keys: [Delete] twice: demolish the selected buildings, or delete the selected units
-- keys: [P] pause, [Esc] cancel or deselect
+- keys: [P] pause, [Backspace] cancel or deselect
 - touch: **Tap** selects, and **two taps** take every unit or building of that kind on screen. Hold a finger still a moment, then drag, to box several.
 - touch: With units selected, tap the ground to move, an enemy to attack or a resource to work.
 - touch: One finger drags the camera, two pinch to zoom, and the minimap moves it too.

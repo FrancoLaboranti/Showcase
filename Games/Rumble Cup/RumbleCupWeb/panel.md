@@ -22,7 +22,7 @@ Five against five, with sliding tackles that floor a man, a special shot for eve
 - keys: [I] special shot
 - keys: [Space] switch to the mate nearest the ball
 - keys: [Z] [X] [C] [V] pass, shoot, tackle, special (the other hand's set)
-- keys: [P] / [Esc] pause
+- keys: [P] / [Backspace] pause
 - pad: In the menus the D-pad or the stick moves the highlight the way you push it, left and right change a line's value, [A] chooses and [B] goes back. During a cup [B] rests, so a late tackle never quits it: MENU and [A] do.
 - pad: [D-pad] move (or the left stick), hold [RT] to sprint
 - pad: [X] shoot (hold to charge)

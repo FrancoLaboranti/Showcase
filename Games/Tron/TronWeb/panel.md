@@ -13,7 +13,7 @@ Your light cycle never stops, and it leaves a solid wall of light behind it. Tur
 - keys: [←] turn left
 - keys: [↓] turn right
 - keys: A click on the left or right half of the screen turns that way too.
-- keys: [Enter] next round, [P] pause, [Esc] back to the menu
+- keys: [Enter] next round, [P] pause, [Backspace] back to the menu
 - keys: In the menu, [↑] [↓] pick a row, [←] [→] change it, [Enter] plays.
 - pad: [LB] or the D-pad's left turns left, [RB] or its right turns right, and the stick does the same
 - pad: [A] next round, [B] back to the menu once the round is over

@@ -16,9 +16,9 @@ Drop bombs that burst in a cross, blow open the crates and whatever crawls betwe
 - keys: [W] [A] [S] [D] move (or the arrows)
 - keys: [Space] / [J] drop a bomb
 - keys: [K] fire the detonator
-- keys: [P] / [Esc] pause, [M] sound
+- keys: [P] / [Backspace] pause, [M] sound
 - keys: Hold a second direction and you turn into the next opening by yourself.
-- keys: When a run ends, [Enter] plays on from that depth (after a victory it takes you to the menu) and [Esc] goes to the menu.
+- keys: When a run ends, [Enter] plays on from that depth (after a victory it takes you to the menu) and [Backspace] goes to the menu.
 - pad: The D-pad or the left stick walks the tunnels.
 - pad: [A] or [RT] drop a bomb, [RB] fires the detonator
 - pad: [Start] pauses, [Select] takes you to the menu

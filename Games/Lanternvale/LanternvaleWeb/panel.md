@@ -18,8 +18,8 @@ Take a quest in the village, walk out of the gate and fight through meadow, fore
 - keys: [Q] drink a potion
 - keys: [E] / [Enter] talk, open, pick up, read
 - keys: [I] [L] [M] bag, quests and map
-- keys: [P] / [Esc] pause
-- keys: In a conversation, [Space] moves on and the number keys pick an answer. The mouse works every menu, and so do the arrows with [Enter], [Esc] stepping back and then closing.
+- keys: [P] / [Backspace] pause
+- keys: In a conversation, [Space] moves on and the number keys pick an answer. The mouse works every menu, and so do the arrows with [Enter], [Backspace] stepping back and then closing.
 - keys: [Q] [E] turn the pages of the bag and the shop
 - pad: Left stick walks, softly or at a run.
 - pad: [RT] attack (hold to keep swinging)
